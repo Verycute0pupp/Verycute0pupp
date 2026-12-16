@@ -53,6 +53,13 @@ use a versão de celular ao seu próprio risco
   **ragatha (digital Circus)**
 </details>
 
+<details>
+  <summary>oi colorem minha árvore</summary>
+
+  https://colormytree.me/2026/0…HQBN6W40SNDSP
+  <img width="30" height="20" alt="1000047122" src="https://github.com/user-attachments/assets/56fbafef-5b5f-4dc1-8f9b-705ae2031967" />
+
+</details>
 <img width="1990" height="109" alt="1000043472" src="https://github.com/user-attachments/assets/9cf9774b-82d5-4316-890f-496f0f5ca715" />
 
 
