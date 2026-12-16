@@ -1,3 +1,5 @@
+<div align="center">
+
 use a versão de celular ao seu próprio risco
 ----
 <img width="1990" height="1314" alt="1000043459" src="https://github.com/user-attachments/assets/fdcfb149-cd88-42a2-a82d-af0045e8f639" />
