@@ -89,3 +89,17 @@ menção honrosa ao grandioso 🙇🏻
 
 <a href="https://github.com/zerstorungswalze"><img width="994" height="574" alt="1000043497" src="https://github.com/user-attachments/assets/d7916614-5f08-4d7b-9ea1-d7abf3512302" /></a>
 
+<details>
+  <summary>🔽 me when</summary>
+  
+<img width="400" height="300" alt="1000049216" src="https://github.com/user-attachments/assets/cea8fbb9-b38d-47fb-ba29-36bf2ce06456" />
+<img width="300" height="291" alt="1000049229" src="https://github.com/user-attachments/assets/59c41a38-d1b5-4f63-acfa-01317f40bd16" />
+<img width="480" height="270" alt="1000049228" src="https://github.com/user-attachments/assets/c3e5f099-8b4f-419a-911a-08689082ebca" />
+
+  <img width="480" height="270" alt="1000049232" src="https://github.com/user-attachments/assets/0450c3af-c8c5-4fba-9d5e-d93e179eae71" />
+<img width="735" height="1203" alt="1000049059" src="https://github.com/user-attachments/assets/15350870-c93c-4d82-a2a2-98d163ee2cd4" />
+<img width="500" height="500" alt="1000049218" src="https://github.com/user-attachments/assets/83bcf638-c6a8-497e-8b77-4eaab479e73c" />
+<img width="200" height="188" alt="1000049215" src="https://github.com/user-attachments/assets/b1a01601-2bcb-4879-9d19-3ad70eaebeb3" />
+<img width="297" height="388" alt="1000049217" src="https://github.com/user-attachments/assets/9449999a-6b2a-474f-a877-9243178bdf22" />
+
+</details>
